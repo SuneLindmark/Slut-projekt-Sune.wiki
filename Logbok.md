@@ -5,4 +5,4 @@ Idag så fixade jag så att mina optionsarrays hamnar i sin egen choices.java s�
 Idag så har jag gjort några ändringar i min text. Jag har börjat kolla upp hur jag ska göra en databas och hur jag ska göra en egen GUI. 
 
 5/5/2020:
-Idag så har jag börjat arbeta på en databas för mitt text äventyr,
+Idag så har jag börjat arbeta på en databas för mitt text äventyr, Jag körde på ett problem där jag inte kunde få databasen att funger pga att jag inte har mysql på denna dator. Men inteliJ fungerar inte på min skoldator
