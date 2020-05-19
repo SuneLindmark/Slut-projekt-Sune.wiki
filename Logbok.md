@@ -9,3 +9,6 @@ Idag så har jag börjat arbeta på en databas för mitt text äventyr, Jag kör
 
 5/12/2020
 Idag så har jag fått en start på min databas. Hela lektionen har gått åt att försöka få mysql att fungera.
+
+5/19/2020
+Idag så har jag försökt få min databas att fungera men jag har inte fått någon lycka på det. Pga att jag har arbetat på att få databasen fungerande så har jag inget att pusha till git idag. 
