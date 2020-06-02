@@ -9,3 +9,4 @@ Det som har gått bra var nästan ingenting. Allt har gått dåligt på ett sät
 Det som har gått mindre bra var att i princip göra hela slutprojektet. Databas kopplingen vill inte fungera och jag förstår inte hur jag ska fixa den. 
 
 I slutsats så under detta arbete så har jag bara kört in i väggar och haft problem genom hela arbetet. Jag känner mig inte nöjd med den produkt som jag har fått ut av detta arbete. Det jag skulle vilja vidareutveckla hade varit att få databasen att fungera, samt att vidareutveckla utseendet på koden så att det ser bättre ut.
+
